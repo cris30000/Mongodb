@@ -1,0 +1,32 @@
+[
+{
+    "name":"arroz",
+    "categoria":"granos",
+    "precio":2700,
+    "stock":30
+},
+{
+    "name":"azucar",
+    "categoria":"endulzantes",
+    "precio":1800,
+    "stock":20
+},
+{
+    "name":"leche",
+    "categoria":"lacteos",
+    "precio":5700,
+    "stock":12
+},
+{
+    "name":"chocolatina",
+    "categoria":"dulces",
+    "precio":4200,
+    "stock":8
+},
+{
+    "name":"aceite",
+    "categoria":"grasas",
+    "precio":9800,
+    "stock":30
+}
+]

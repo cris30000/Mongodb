@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "68cc7865ffa653d81a5c5978"
+  },
+  "name": "Camilo",
+  "lastname": "Vargas",
+  "age": 22,
+  "address": "calle 4"
+},
+{
+  "_id": {
+    "$oid": "68cc7c71ffa653d81a5c597a"
+  },
+  "name": "Juan",
+  "lastname": "Moreno"
+},
+{
+  "_id": {
+    "$oid": "68cc7d23ffa653d81a5c597c"
+  },
+  "name": "Ana",
+  "lastname": "Perez",
+  "adress": {
+    "country": "Colombia",
+    "city": "Popayan"
+  }
+}]
